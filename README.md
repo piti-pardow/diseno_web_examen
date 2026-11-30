@@ -55,7 +55,7 @@ Los archivos `bootstrap.min.css` y `plugins.js` se reutilizaron desde la plantil
 
 Para visualizar el proyecto localmente, descargar los archivos y abrir `index.html` en un navegador web, conservando la estructura de carpetas. No se requiere instalar dependencias ni utilizar una base de datos.
 
-**Sitio publicado en Netlify:** pendiente de incorporar el enlace tras el despliegue.
+Sitio publicado en Netlify: https://diseno-web-examen.netlify.app
 
 ## Aviso académico y créditos
 
